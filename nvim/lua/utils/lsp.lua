@@ -22,6 +22,7 @@ end
 -- Repos that use biome instead of the standard prettier/eslint tooling
 M.BIOME_REPOS = {
 	vim.fn.expand("~/Repos/switch-tracker-api"),
+	vim.fn.expand("~/Repos/ts-fsm"),
 }
 
 function M.is_biome_repo(path)
