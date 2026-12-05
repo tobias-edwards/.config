@@ -49,6 +49,10 @@ mise/*
 !tmux/
 tmux/*
 !tmux/tmux.conf
+!tmux/scripts
+!tmux/scripts/*
+!tmux/vendor
+!tmux/vendor/*
 !tridactyl
 !zellij/
 zellij/*

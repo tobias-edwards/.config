@@ -6,10 +6,15 @@ neovim = "stable"
 deno = "latest"
 java = "latest"
 redis = "latest"
-python = "3.13"
+python = "3.13.14"
+snyk = "latest"
+gcloud = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = ["bun"]
 
 [settings.ruby]
+compile = false
+
+[settings.python]
 compile = false
